@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.idea/
+.vscode/
+*.egg-info/
+.DS_Store
+Thumbs.db
+# relatórios gerados ao usar o programa (os de exemplo ficam em docs/)
+/relatorio*.*
+/rel.*

@@ -1,0 +1,1 @@
+Entre os temas clássicos da computação está o de colocar dados em ordem. O método conhecido como Merge Sort parte o vetor em duas partes, resolve cada parte separadamente e depois junta os resultados. No pior cenário ele gasta tempo n log n, porém usa um espaço extra que cresce com a quantidade de dados.
