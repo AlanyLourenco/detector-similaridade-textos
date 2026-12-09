@@ -122,9 +122,13 @@ original com cada um mostra como os métodos reagem a cada tipo de mudança.
 O comando `--experimento` compara textos de 100 a 5.000 tokens, repete cada medição e salva os resultados em
 [`docs/experimentos/`](docs/experimentos).
 
-| Tempo (mediana) | Memória (pico) |
-|:---:|:---:|
-| <img src="docs/experimentos/grafico_tempo.svg" alt="Gráfico de tempo por tamanho do texto" width="420"> | <img src="docs/experimentos/grafico_memoria.svg" alt="Gráfico de memória por tamanho do texto" width="420"> |
+**Tempo (mediana, escala log)**
+
+<img src="docs/experimentos/grafico_tempo.svg" alt="Gráfico de tempo por tamanho do texto, em escala logarítmica" width="820">
+
+**Memória (pico, escala log)**
+
+<img src="docs/experimentos/grafico_memoria.svg" alt="Gráfico de memória por tamanho do texto, em escala logarítmica" width="820">
 
 O que os números mostram:
 
